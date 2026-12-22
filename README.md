@@ -10,13 +10,14 @@ The pandas library is massive, and it’s common for frequent users to be unawar
 
 
 ## Instructions and Navigation
-All of the code is organized into folders. Each folder starts with a number followed by the application name. For example, Chapter02.
+Open a chapter notebook, such as [Chapter 02](Chapter%2002%20Essential%20DataFrame%20Operations.ipynb), from the repository root. Keep the [data](data) directory beside the notebooks so relative paths resolve. To download a single CSV, open the file on GitHub and choose **Download raw file**.
 
 
 
 The code will look like the following:
 ```
->>> employee = pd.read_csv('data/employee')
+>>> import pandas as pd
+>>> employee = pd.read_csv('data/employee.csv')
 >>> max_dept_salary = employee.groupby('DEPARTMENT')['BASE_SALARY'].max()
 ```
 
